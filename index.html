@@ -700,6 +700,11 @@
       padding-left: 4px;
     }
 
+    .schedule td:first-child { white-space: nowrap; width: 30%; }
+    @media (max-width: 550px) {
+      #schedule .schedule th, #schedule .schedule td { padding: 10px; font-size: 14px; }
+    }
+
     .schedule {
       width: 100%;
       border-collapse: collapse;
@@ -907,8 +912,8 @@
     </aside>
 
     <div class="facts" aria-label="Workshop facts">
-      <div class="fact"><b>When</b><span>During ICDCN 2027, 4-7 January 2027</span></div>
-      <div class="fact"><b>Where</b><span>National Institute of Technology Karnataka, Surathkal, India</span></div>
+      <div class="fact"><b>When</b><span>4 January 2027 · 16:00–16:30 and 17:00–18:00 IST</span><a href="#schedule" style="color: var(--teal); font-weight: 700;">View tentative presentation schedule</a></div>
+      <div class="fact"><b>Where</b><span>LHC C – Seminar Hall (Ground Floor)<br>NITK Surathkal, India</span></div>
     </div>
 
     <section>
@@ -1043,7 +1048,7 @@
         <div class="date"><time><s>1 Sep 2026</s>20 Sep 2026</time><span>Paper submission deadline <span class="extended-label">[final deadline]</span></span></div>
         <div class="date"><time>15 Oct 2026</time><span>Acceptance notification</span></div>
         <div class="date"><time>29 Oct 2026</time><span>Camera-ready deadline</span></div>
-        <div class="date"><time>4-7 Jan 2027</time><span>Workshop during ICDCN 2027</span></div>
+        <div class="date"><time>4 Jan 2027</time><span>ASCENT workshop</span></div>
       </div>
     </section>
 
@@ -1085,6 +1090,19 @@
         <div class="section-head">
           <h2>Accepted Papers</h2>
           <p class="lead">We are pleased to announce the seven papers accepted for presentation at ASCENT 2027.</p>
+        </div>
+        <div id="schedule" style="scroll-margin-top: 180px; margin-bottom: 32px;">
+          <h3 style="margin: 0 0 6px; color: var(--navy);">Paper presentation schedule (tentative)</h3>
+          <p style="margin: 0 0 14px;">4 January 2027 · LHC C – Seminar Hall (Ground Floor), NITK Surathkal</p>
+          <table class="schedule" aria-label="ASCENT paper presentations on 4 January 2027">
+            <thead><tr><th scope="col">Time (IST)</th><th scope="col">Session</th></tr></thead>
+            <tbody>
+              <tr><td>16:00–16:30</td><td>Paper presentations · Part 1</td></tr>
+              <tr style="color: var(--muted); background: var(--mist);"><td>16:30–17:00</td><td>Tea / coffee break</td></tr>
+              <tr><td>17:00–18:00</td><td>Paper presentations · Part 2</td></tr>
+            </tbody>
+          </table>
+          <p style="margin: 12px 0 0;"><a href="https://cs3-lab.github.io/icdcn/program/program-schedule.html" target="_blank" rel="noopener noreferrer" style="color: var(--teal); font-weight: 700;">View the full ICDCN 2027 program schedule ↗</a></p>
         </div>
         <div class="accepted-papers">
           <article class="accepted-paper">
